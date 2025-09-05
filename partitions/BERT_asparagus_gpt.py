@@ -1,0 +1,4 @@
+BERT_clusters = {
+    "partition_1": {"classes":['Asparagus', 'ASE_Calculator', 'TagReplacement', 'ShellCalculator', 'PyCharmm_Calculator', 'SlurmCalculator', 'Model_PhysNet', 'Model_PaiNN', 'BaseModel', 'EnsembleModel', 'FileManager', 'Configuration', 'Sampler', 'Vibrations_Asparagus', 'MetaDynamicLogger', 'Output_PaiNN', 'Output_PhysNet', 'MEP', 'AdaptiveSampling', 'HyperParameterTuning', 'EnsembleTrainer']},
+    "partition_2": {"classes":['Poly6Cutoff', 'CosineCutoff', 'CosineCutoff_range', 'DenseLayer', 'ResidualLayer', 'PaiNNInteraction', 'PaiNNMixing', 'PaiNNOutput_scalar', 'GaussianRBF', 'GaussianRBF_PhysNet', 'InteractionBlock', 'InteractionLayer', 'OutputBlock', 'Input_PaiNN', 'Input_PhysNet', 'ZBL_repulsion', 'TorchNeighborListRangeSeparated', 'TorchNeighborListRangeSeparatedFragments']}
+}

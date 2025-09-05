@@ -1,0 +1,6 @@
+LLM,Precision,Recall
+asparagus_Output_deepseek-r1-distill-llama-70b_Classes_Classification.csv,0.3351381140433356,0.3307720057720057
+asparagus_Output_llama-3.1-8b-instant_Classes_Classification.csv,0.10893518518518519,0.24166666666666664
+asparagus_Output_llama-3.3-70b-versatile_Classes_Classification.csv,0.22129940991548136,0.28428030303030305
+asparagus_Output_openai-gpt-oss-20b_Classes_Classification.csv,0.2754924373130895,0.42102272727272727
+asparagus_Output_qwen3-32b_Classes_Classification.csv,0.26749537227478404,0.2936580086580086

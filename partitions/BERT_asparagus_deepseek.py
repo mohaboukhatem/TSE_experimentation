@@ -1,0 +1,4 @@
+BERT_clusters = {
+    'cluster_1': ['Asparagus', 'ASE_Calculator', 'TagReplacement', 'ShellCalculator', 'SlurmCalculator', 'Model_PhysNet', 'Model_PaiNN', 'BaseModel', 'EnsembleModel', 'FileManager', 'Configuration', 'MDSampler', 'Sampler', 'Vibrations_Asparagus', 'MetaDynamicLogger', 'Output_PaiNN', 'Output_PhysNet', 'AdaptiveSampling', 'HyperParameterTuning', 'Tester', 'Trainer', 'EnsembleTrainer'],
+    'cluster_2': ['Poly6Cutoff', 'Poly6Cutoff_range', 'CosineCutoff', 'CosineCutoff_range', 'DenseLayer', 'ResidualLayer', 'PaiNNInteraction', 'PaiNNMixing', 'GaussianRBF', 'GaussianRBF_PhysNet', 'InteractionBlock', 'InteractionLayer', 'OutputBlock', 'Electrostatic_shift', 'Input_PaiNN', 'PC_shielded_electrostatics', 'PC_Dipole_damped_electrostatics', 'ZBL_repulsion', 'TorchNeighborListRangeSeparated', 'TorchNeighborListRangeSeparatedFragments']
+}

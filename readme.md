@@ -1,0 +1,4 @@
+- /data = llm outputs
+- /Ground_truth = ablation study
+- /partitions = final decompositions
+- *.ipynb = models implementation

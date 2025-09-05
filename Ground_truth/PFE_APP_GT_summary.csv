@@ -1,0 +1,6 @@
+LLM,Precision,Recall
+PFE APP_Output_deepseek-r1-distill-llama-70b_Classes_Classification.csv,0.4917450906581342,0.3957613423228257
+PFE APP_Output_llama-3.1-8b-instant_Classes_Classification.csv,0.2338298054858564,0.37637520525451557
+PFE APP_Output_llama-3.3-70b-versatile_Classes_Classification.csv,0.5427015200973254,0.5061337474469794
+PFE APP_Output_openai-gpt-oss-20b_Classes_Classification.csv,0.49281148195955504,0.5219100742431501
+PFE APP_Output_qwen-qwen3-32b_Classes_Classification.csv,0.46120678332378984,0.4295723899013587
