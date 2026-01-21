@@ -1,0 +1,143 @@
+{
+  "partition_1": {
+    "classes": [
+      "ConfidenceCalculatorStrategy",
+      "DataUpdateResponse",
+      "DirectDisplayResponse",
+      "ErrorResponse",
+      "HealthResponse",
+      "MLFlowConfig",
+      "MetaInfo",
+      "Metrics",
+      "ModelInfo",
+      "ModelListMlflowResponse",
+      "ModelListResponse",
+      "ModelMetadataResponse",
+      "PredictionResponse",
+      "PredictionsResponse",
+      "StockDataResponse",
+      "StockItem",
+      "StocksListDataResponse",
+      "TrainingStatusResponse",
+      "TrainingTask",
+      "TrainingTasksResponse",
+      "TrainingTrainersResponse"
+    ]
+  },
+  "partition_2": {
+    "classes": [
+      "AllFeatureSelector",
+      "BaseSaver",
+      "BaseTrainer",
+      "EmojiFilter",
+      "FeatureSelectionStrategy",
+      "InputFormatterStrategy",
+      "JoblibSaver",
+      "KerasSaver",
+      "LSTMPredictor",
+      "NumpyOutputFormatter",
+      "OutputFormatterStrategy",
+      "PandasSeriesFormatter",
+      "PostgresDatabaseConfig",
+      "ProphetOutputFormatter",
+      "ProphetPredictor",
+      "ScalerFactory",
+      "XGBoostPredictor"
+    ]
+  },
+  "partition_3": {
+    "classes": [
+      "APIConfig",
+      "DataConfig",
+      "ModelMetadata",
+      "ModelMlflowInfo",
+      "ModelVersionInfo",
+      "MonitoringConfig",
+      "NewsAnalysisResponse",
+      "NewsDataResponse",
+      "OHLCVFeatureSelector",
+      "PreprocessingConfig",
+      "ProcessedData",
+      "RabbitMQConfig",
+      "TrainingResponse"
+    ]
+  },
+  "partition_4": {
+    "classes": [
+      "ApiService",
+      "AuthApi",
+      "AuthController",
+      "AuthServer",
+      "ChatbotService",
+      "CommandDispatcher",
+      "Configuration",
+      "PortfolioApi",
+      "Prediction",
+      "QueryDispatcher",
+      "StockApi",
+      "StockPrice",
+      "TimeApi",
+      "UserApi",
+      "UsersApi"
+    ]
+  },
+  "partition_5": {
+    "classes": [
+      "BaseAPI",
+      "LSTMModel",
+      "Program",
+      "ProphetModel",
+      "RequiredError",
+      "SimpleConversationMemory",
+      "XGBoostModel"
+    ]
+  },
+  "partition_6": {
+    "classes": [
+      "BaseDataProcessor",
+      "DataSplitter",
+      "InitialClientCreate",
+      "LSTMConfidenceCalculator",
+      "LSTMTrainer",
+      "ModelConfig",
+      "ProphetConfidenceCalculator",
+      "ProphetFeatureSelector",
+      "ProphetTrainer",
+      "SeasonalFeatureSelector",
+      "TechnicalAnalysisFeatureSelector",
+      "UserPrincipalContextModelSnapshot",
+      "XGBoostConfidenceCalculator"
+    ]
+  },
+  "partition_7": {
+    "classes": [
+      "BaseModel",
+      "BaseService",
+      "ConfidenceCalculator",
+      "Config",
+      "DataCleaner",
+      "DataNormalizer",
+      "DataProcessingService",
+      "DataService",
+      "DeploymentService",
+      "EvaluationService",
+      "FeatureBuilder",
+      "FeatureSelector",
+      "InputFormatter",
+      "MLflowModelManager",
+      "ModelRegistry",
+      "MonitoringService",
+      "NewsService",
+      "OrchestrationService",
+      "OutputFormatter",
+      "PredictionStorage",
+      "ProphetInputFormatter",
+      "ScalerManager",
+      "SequenceInputFormatter",
+      "TrainingService",
+      "VisualizationService",
+      "XGBoostInputFormatter",
+      "XGBoostTrainer"
+    ]
+  }
+}
